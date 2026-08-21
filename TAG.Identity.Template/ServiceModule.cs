@@ -1,6 +1,5 @@
 ﻿using Paiwise;
 using System;
-using System.Collections.Generic;
 using System.Threading.Tasks;
 using Waher.Events;
 using Waher.IoTGateway;
@@ -89,6 +88,51 @@ namespace TAG.Identity.Template
 		#endregion
 
 		#region IIdentityAuthenticatorService
+
+		/// <summary>
+		/// ID of service provider.
+		/// </summary>
+		public string Id => typeof(ServiceModule).Namespace;
+
+		/// <summary>
+		/// Displayable name of service provider.
+		/// </summary>
+		public string Name => "Template Identity Authenticator";
+
+		/// <summary>
+		/// Optional URL to icon of service provider.
+		/// </summary>
+		public string IconUrl => string.Empty;
+
+		/// <summary>
+		/// Width of icon, if available.
+		/// </summary>
+		public int IconWidth => 0;
+
+		/// <summary>
+		/// Height of icon, if available.
+		/// </summary>
+		public int IconHeight => 0;
+
+		/// <summary>
+		/// Required properties for the identity authenticator service.
+		/// </summary>
+		public string[] RequiredProperties => Array.Empty<string>();
+
+		/// <summary>
+		/// Optional properties for the identity authenticator service.
+		/// </summary>
+		public string[] OptionalProperties => Array.Empty<string>();
+
+		/// <summary>
+		/// Required attachments for the identity authenticator service.
+		/// </summary>
+		public string[] RequiredAttachments => Array.Empty<string>();
+
+		/// <summary>
+		/// Optional attachments for the identity authenticator service.
+		/// </summary>
+		public string[] OptionalAttachments => Array.Empty<string>();
 
 		/// <summary>
 		/// If the interface understands objects such as <paramref name="Object"/>.
